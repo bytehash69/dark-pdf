@@ -1,0 +1,8 @@
+[package]
+name = "img-inverter"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+image = { version = "0.24", features = ["png"] }
+printpdf = "0.8.2"
